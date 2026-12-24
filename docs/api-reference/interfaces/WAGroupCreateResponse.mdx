@@ -1,9 +1,11 @@
 ---
 title: "WAGroupCreateResponse"
-description: "Interface WAGroupCreateResponse in the Baileys API."
+description: "WhatsApp's old answer to creating a group."
 ---
 
-Defined in: [baileys/src/Types/GroupMetadata.ts:91](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L91)
+Defined in: [baileys/src/Types/GroupMetadata.ts:136](https://github.com/dennyatahu/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L136)
+
+WhatsApp's old answer to creating a group. Baileys doesn't use it: `groupCreate()` returns [GroupMetadata](/api-reference/interfaces/GroupMetadata).
 
 ## Properties
 
@@ -11,7 +13,9 @@ Defined in: [baileys/src/Types/GroupMetadata.ts:91](https://github.com/WhiskeySo
 
 > `optional` **gid**: `string`
 
-Defined in: [baileys/src/Types/GroupMetadata.ts:93](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L93)
+Defined in: [baileys/src/Types/GroupMetadata.ts:140](https://github.com/dennyatahu/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L140)
+
+The new group's JID.
 
 ***
 
@@ -19,7 +23,9 @@ Defined in: [baileys/src/Types/GroupMetadata.ts:93](https://github.com/WhiskeySo
 
 > `optional` **participants**: \[\{\}\]
 
-Defined in: [baileys/src/Types/GroupMetadata.ts:94](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L94)
+Defined in: [baileys/src/Types/GroupMetadata.ts:142](https://github.com/dennyatahu/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L142)
+
+The result for each member.
 
 ***
 
@@ -27,4 +33,6 @@ Defined in: [baileys/src/Types/GroupMetadata.ts:94](https://github.com/WhiskeySo
 
 > **status**: `number`
 
-Defined in: [baileys/src/Types/GroupMetadata.ts:92](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L92)
+Defined in: [baileys/src/Types/GroupMetadata.ts:138](https://github.com/dennyatahu/Baileys/blob/master/packages/baileys/src/Types/GroupMetadata.ts#L138)
+
+The status code.
